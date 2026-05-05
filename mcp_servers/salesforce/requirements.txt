@@ -1,7 +1,7 @@
-mcp==1.11.0
-starlette>=0.40.0
+mcp==1.23.0
+starlette>=1.0.0
 uvicorn>=0.32.1
 click>=8.1.7
-python-dotenv>=1.0.1
+python-dotenv>=1.2.2
 simple-salesforce>=1.12.6
-requests>=2.32.3 
+requests>=2.33.1 
